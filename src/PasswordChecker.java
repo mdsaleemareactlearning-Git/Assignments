@@ -30,7 +30,7 @@ public class PasswordChecker {
         if (hasLower) passedCount++;
         if (hasDigit) passedCount++;
 
-        System.out.println("\n--- VALIDATION RESULTS ---");
+        System.out.println("--- VALIDATION RESULTS ---");
         System.out.println("1. At least 8 characters : " + (hasMinLength ? "PASS" : "FAIL"));
         System.out.println("2. At least 1 uppercase  : " + (hasUpper ? "PASS" : "FAIL"));
         System.out.println("3. At least 1 lowercase  : " + (hasLower ? "PASS" : "FAIL"));
